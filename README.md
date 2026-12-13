@@ -141,22 +141,11 @@ See `AGENTS.md` for the prioritized implementation plan, and acceptance criteria
 - Linting: ESLint + Prettier
 - CI: GitHub Actions to run lint and tests on PRs
 
-## Contributing
-Please see [CONTRIBUTING.md](CONTRIBUTING.md) for detailed contribution guidelines.
-
 ## Questions & assumptions
 - JWT tokens include a role claim for role-based access control.
 - Lab results are entered manually via a lab technician UI (no instrument integration in MVP).
 - No advanced privacy auditing is implemented in MVP (discuss if needed).
 
----
+ 
 
-Project brief
-
-A domain brief was used to scope the project and determine user roles and use cases. All technical details needed for implementation are included in `AGENTS.md`.
-
----
-
-License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+ 

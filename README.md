@@ -2,16 +2,6 @@
 
 A consolidated MERN-stack reference implementation and development plan for a Smart Health Care System designed for urban hospitals. The system focuses on reducing wait times and improving coordination between departments by providing a single platform for appointments, triage/admission, laboratory orders/results, and e-prescription + pharmacy workflows.
 
-The repository contains a prescriptive implementation blueprint in `AGENTS.md` intended for an automated coding agent (Copilot) or developers to implement the project end-to-end.
-
-Note: For high-level domain context, an attached project brief was used during scoping. All technical implementation details are self-contained in `AGENTS.md`.
-
-## Quick links
-- [AGENTS](AGENTS.md) — authoritative, self-contained spec and implementation plan (models, API, frontend, tasks)
-- [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) — Code of conduct
-- [CONTRIBUTING](CONTRIBUTING.md) — Contributing guidelines
-- [SECURITY POLICY](SECURITY.md) — Security policy
-
 ## Project overview
 
 Goals:
